@@ -4,7 +4,9 @@ on: pull_request
 
 jobs:
   automerge:
-    if: github.actor == 'dependabot[bot]' && github.repository_owner == 'KubeRocketCI'
+    if: >-
+      github.actor == 'dependabot[bot]' &&
+      github.repository_owner == 'KubeRocketCI'
     permissions:
       contents: write
       pull-requests: write
